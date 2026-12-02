@@ -1,5 +1,18 @@
 cff-version: 1.2.0
 message: "If you use this observatory dataset, please cite it as below."
 title: "Indonesia Judicial Regulatory Impact Observatory (IJRIO)"
+authors:
+  - family-names: Mustafa
+    given-names: Cecep
+    orcid: "https://orcid.org/0000-0003-0037-497X"
+    affiliation: "Indonesian Judicial College (IJC), Mahkamah Agung RI"
 version: "1.0.0-stage0"
 date-released: "2026-11-24"
+repository-code: "https://github.com/bsdkijc-dev/indonesia-judicial-regulatory-impact-observatory"
+identifiers:
+  - type: doi
+    value: "10.34740/kaggle/ds/13621600"
+    description: "Kaggle dataset: IJRIO - Indonesia PERMA Master Registry"
+  - type: url
+    value: "https://github.com/bsdkijc-dev/indonesia-judicial-regulatory-impact-observatory"
+    description: "GitHub repository"
